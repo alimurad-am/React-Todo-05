@@ -1,0 +1,43 @@
+
+.main-container{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  border: 1px solid red;
+  /* height: 50vh; */
+}
+.form-container{
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  width: 35%;
+}
+.form-container > input{
+  height: 5vh;
+  width: 80%;
+  border-radius: 5px;  
+  margin-bottom: 15px;
+}
+.form-container > input::placeholder{
+  font-size: 18px;
+  padding: 10px;
+
+}
+.form-container > button{
+  height: 6vh;
+  width: 35%;
+  border-radius: 5px;  
+  text-align: center;
+  background-color: yellow;
+  color: white;
+  font-size: 20px;
+  border-style: none;
+  cursor: pointer;
+  border: 1px solid blue;
+
+}
+.result-div{
+  width: 100%;
+  margin-top: 10px;
+}
